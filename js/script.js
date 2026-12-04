@@ -22,6 +22,11 @@ const projects = [
       summary: '시맨틱 태그로 구조를 잡고 CSS 로 꾸민 첫 번째 페이지입니다.',
       learn: 'HTML 구조와 CSS 선택자',
       url: 'https://junseo0826.github.io/Html_2026/' },
+   { date: '2026.09', tech: 'HTML, CSS',
+      title: '스터디 모집', type: '웹사이트',
+      summary: 'JavaScript를 사용한 첫번째 페이지입니다.',
+      learn: 'position, clip-path, 애니메이션, JavaScript 기초',
+      url: 'https://junseo0826.github.io/Full-Stack-Dev-Study-2026_09_22-/' },
    { date: '2026.10', tech: 'HTML, CSS, JavaScript',
       title: '카페 랜딩 페이지', type: '웹사이트',
       summary: '가상 카페의 오픈 안내 페이지입니다. 메뉴 가격표와 신청 폼이 있습니다.',
@@ -46,7 +51,17 @@ const projects = [
       title: '카페 키오스크', type: '앱',
       summary: '메뉴를 눌러 주문을 담고 총 수량과 결제금액을 확인합니다.',
       learn: '장바구니 배열, 합계 계산, localStorage 저장',
-      url: 'https://junseo0826.github.io/CAFE_2026_11_13/' }
+      url: 'https://junseo0826.github.io/CAFE_2026_11_13/' },
+   { date: '2026.11', tech: 'HTML, CSS, JavaScript',
+      title: '명함 만들기', type: '앱',
+      summary: '왼쪽 입력 양식에 이름, 학과, 연락처, 한줄 소개를 입력하면 오른쪽 명함에 글자가 바로바로 반영되는 페이지를 만듭니다.',
+      learn: 'label, fieldset, legend, 입력값 읽기',
+      url: 'https://junseo0826.github.io/2026_NameCard/' },
+   { date: '2026.11', tech: 'HTML, CSS, JavaScript',
+      title: '행맨', type: '게임',
+      summary: '단어의 힌트를 보고 알파벳을 하나씩 눌러 숨은 영어 단어를 맞힙니다.',
+      learn: '알파벳 버튼 만들기, 승/패 확인',
+      url: 'https://junseo0826.github.io/2026_Hangman/' }   
 ];
 
 /* ===== 영역 3. 카드 하나 만들기 =====
